@@ -45,9 +45,9 @@ export function Hero() {
             className="anim-rise mt-7 max-w-xl text-lg leading-relaxed text-pretty text-white/75"
             style={delay(0.6)}
           >
-            Drones agricoles, gestion scolaire et hospitalière, intelligence
-            artificielle et cloud privé&nbsp;: nous déployons tout sur place, et
-            vos données ne quittent pas le pays.
+            Drones agricoles, gestion scolaire, hospitalière, domaniale et
+            douanière, intelligence artificielle et cloud privé&nbsp;: nous
+            déployons tout sur place, et vos données ne quittent pas le pays.
           </p>
 
           <div className="anim-rise mt-10 flex flex-wrap gap-3" style={delay(0.75)}>

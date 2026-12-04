@@ -1,15 +1,21 @@
 import {
   Archive,
+  ArrowLeftRight,
   BarChart3,
   BookOpenCheck,
   Bot,
   Brain,
   BriefcaseBusiness,
   Bug,
+  Building2,
   CalendarClock,
   Cloud,
   CloudCog,
+  Coins,
+  Container,
+  CreditCard,
   DatabaseBackup,
+  FileCheck,
   FileSearch,
   FileText,
   FlaskConical,
@@ -17,20 +23,27 @@ import {
   HardDrive,
   HeartPulse,
   Landmark,
+  LandPlot,
   Languages,
   LineChart,
+  ListChecks,
   LockKeyhole,
   Mail,
   Map,
+  MapPinned,
   MessagesSquare,
   Pill,
   Plane,
   Receipt,
+  Scale,
   ScanEye,
+  ScanSearch,
+  ScrollText,
   Server,
   ShieldCheck,
   Sprout,
   Stethoscope,
+  Truck,
   UserRoundCheck,
   Users,
   Video,
@@ -50,6 +63,8 @@ export type SolutionSlug =
   | "gestion-hospitaliere"
   | "intelligence-artificielle"
   | "cloud-souverain"
+  | "gestion-domaniale"
+  | "gestion-douaniere"
 
 // Stock photos from Unsplash (free commercial use, https://unsplash.com/license),
 // illustrating each sector: they do not show SoluTech TD's own projects.
@@ -549,6 +564,186 @@ export const solutions: Solution[] = [
       "Un cloud privé dédié",
       "Sauvegardes sur plusieurs sites et plan de reprise",
       "Supervision et support assurés localement",
+    ],
+  },
+  {
+    slug: "gestion-domaniale",
+    name: "Gestion domaniale et foncière",
+    sector: "Foncier",
+    icon: LandPlot,
+    headline: "Chaque parcelle a sa place sur la carte et un seul titre",
+    summary: "Titres fonciers, cadastre et biens de l'État dans un même registre.",
+    intro:
+      "Un système d'information foncier qui relie les Domaines, le Cadastre et la Conservation foncière, en complément des outils déjà en place.",
+    cover: {
+      // 2-uiKu8K7eM, Tumureebire Onesmus (Ibanda, Ouganda), cropped to remove the photographer's watermark
+      src: "/images/solutions/gestion-domaniale-cover.jpg",
+      alt: "Vue aérienne d'une ville dense, avec ses rues en terre et ses parcelles bâties",
+    },
+    scene: {
+      // AZzGbdlPE18, Scott Blake
+      src: "/images/solutions/gestion-domaniale-scene.jpg",
+      alt: "Un géomètre relève un terrain avec une station totale",
+    },
+    challenge:
+      "Au Tchad, une même parcelle est parfois vendue ou attribuée deux fois, et les conflits fonciers restent fréquents. Les dossiers circulent entre plusieurs services, et l'État peine à tenir à jour l'inventaire de ses terrains et de ses bâtiments.",
+    approach:
+      "Chaque parcelle reçoit un identifiant unique, relié à ses limites sur la carte et à l'historique de ses titres. Les services fonciers travaillent sur les mêmes données, et chaque opération y laisse une trace.",
+    features: [
+      {
+        title: "Registre foncier numérique",
+        text: "Titres, mutations et hypothèques inscrits dans un registre unique et sécurisé.",
+        icon: ScrollText,
+      },
+      {
+        title: "Cadastre géoréférencé",
+        text: "Des limites relevées au GPS ou par drone, reportées sur une carte commune à tous les services.",
+        icon: MapPinned,
+      },
+      {
+        title: "Contrôle des attributions",
+        text: "Une parcelle déjà attribuée, titrée ou en litige est signalée avant toute nouvelle opération.",
+        icon: ShieldCheck,
+      },
+      {
+        title: "Patrimoine de l'État",
+        text: "Inventaire des terrains, bâtiments et logements publics, avec leurs occupants et leurs baux.",
+        icon: Building2,
+      },
+      {
+        title: "Archives numérisées",
+        text: "Registres et plans anciens scannés, indexés et retrouvés en quelques secondes.",
+        icon: Archive,
+      },
+      {
+        title: "Suivi des demandes",
+        text: "Chaque dossier suit un circuit tracé, et le demandeur est prévenu par SMS à chaque étape.",
+        icon: ListChecks,
+      },
+      {
+        title: "Recettes domaniales",
+        text: "Loyers, redevances et droits calculés automatiquement, puis suivis jusqu'à leur encaissement.",
+        icon: Coins,
+      },
+      {
+        title: "Vérification des titres",
+        text: "Les notaires et les banques habilités vérifient un titre avant une vente ou un prêt.",
+        icon: FileSearch,
+      },
+    ],
+    advantages: [
+      "Les données des outils existants sont reprises, sans tout ressaisir.",
+      "Des relevés de terrain réalisés par nos propres équipes, au GPS et par drone.",
+      "Des données foncières hébergées au Tchad, sous le contrôle de l'administration.",
+      "Un démarrage dans une commune pilote, avant l'extension au reste du pays.",
+    ],
+    impacts: [
+      "Moins de doubles attributions et de litiges fonciers",
+      "Des titres délivrés plus rapidement",
+      "Des recettes domaniales mieux recouvrées",
+      "Un patrimoine de l'État connu et protégé",
+    ],
+    audiences: [
+      "Direction générale des Domaines",
+      "Cadastre et Conservation foncière",
+      "Ministère de l'Aménagement du territoire",
+      "Communes et collectivités",
+      "Notaires, géomètres et banques",
+    ],
+    highlights: [
+      "Chaque parcelle identifiée et délimitée sur la carte",
+      "Alerte sur les parcelles déjà attribuées ou en litige",
+      "Registres et plans anciens numérisés",
+    ],
+  },
+  {
+    slug: "gestion-douaniere",
+    name: "Gestion douanière",
+    sector: "Douanes",
+    icon: Container,
+    headline: "Suivre les marchandises et sécuriser les recettes douanières",
+    summary: "La douane suit les marchandises en transit et voit ses recettes au jour le jour.",
+    intro:
+      "Des outils pour la douane et ses partenaires, conçus pour fonctionner avec SYDONIA World, le système de dédouanement déjà en place.",
+    cover: {
+      // 5k68xh2BS3g, Sweder Breet (Kenya)
+      src: "/images/solutions/gestion-douaniere-cover.jpg",
+      alt: "Deux camions porte-conteneurs roulent sur une route nationale",
+    },
+    scene: {
+      // Annl9CjEaEs, Ali Mkumbwa (port de Dar es Salaam), slightly desaturated to match the other photos
+      src: "/images/solutions/gestion-douaniere-scene.jpg",
+      alt: "Des conteneurs empilés et des portiques de chargement sur les quais d'un port",
+    },
+    challenge:
+      "Le Tchad n'a pas d'accès à la mer : l'essentiel de ses importations parcourt plus de mille kilomètres de route depuis des ports comme Douala. En chemin, des marchandises peuvent sortir du circuit sans payer de droits, et certains postes frontières restent mal connectés.",
+    approach:
+      "Les camions en transit, les postes frontières et les bureaux de dédouanement partagent une même plateforme. La Direction générale voit en temps réel où se trouvent les marchandises et ce qui a été encaissé.",
+    features: [
+      {
+        title: "Suivi du transit",
+        text: "Scellés électroniques et suivi GPS des camions, avec une alerte en cas d'arrêt suspect ou de détour.",
+        icon: Truck,
+      },
+      {
+        title: "Contrôles ciblés",
+        text: "Un score de risque par déclaration, pour concentrer les contrôles physiques là où ils sont utiles.",
+        icon: ScanSearch,
+      },
+      {
+        title: "Valeur en douane",
+        text: "Des prix de référence pour repérer les marchandises sous-évaluées.",
+        icon: Scale,
+      },
+      {
+        title: "Documents dématérialisés",
+        text: "Manifestes, factures et certificats déposés et vérifiés en ligne.",
+        icon: FileCheck,
+      },
+      {
+        title: "Paiement électronique",
+        text: "Droits et taxes payés en ligne, avec une quittance immédiate.",
+        icon: CreditCard,
+      },
+      {
+        title: "Recettes en temps réel",
+        text: "Droits liquidés et encaissés, suivis chaque jour par bureau et par type de marchandise.",
+        icon: LineChart,
+      },
+      {
+        title: "Postes frontières connectés",
+        text: "Saisie hors ligne dans les postes isolés, synchronisation dès que le réseau revient.",
+        icon: WifiOff,
+      },
+      {
+        title: "Échanges de données",
+        text: "Liaison avec SYDONIA World, les banques et les douanes des pays de transit.",
+        icon: ArrowLeftRight,
+      },
+    ],
+    advantages: [
+      "Une équipe basée au Tchad pour l'installation, la maintenance et le support.",
+      "Des données douanières hébergées au Tchad, sous le contrôle de la Direction générale.",
+      "Un démarrage sur un corridor pilote, comme Douala–N'Djamena, avant l'extension aux autres axes.",
+      "La formation des agents, des transitaires et des transporteurs.",
+    ],
+    impacts: [
+      "Moins de marchandises qui échappent aux droits pendant le transit",
+      "Des contrôles plus rapides pour les opérateurs en règle",
+      "Des recettes mieux recouvrées",
+      "Des statistiques du commerce extérieur fiables et à jour",
+    ],
+    audiences: [
+      "Direction générale des douanes et droits indirects",
+      "Ministère des Finances",
+      "Commissionnaires en douane et transitaires",
+      "Transporteurs et chargeurs",
+      "Importateurs et exportateurs",
+    ],
+    highlights: [
+      "Suivi GPS des camions en transit",
+      "Contrôles ciblés selon le risque",
+      "Recettes consolidées chaque jour",
     ],
   },
 ]

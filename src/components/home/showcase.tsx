@@ -7,7 +7,15 @@ import { Reveal } from "../reveal"
 import { SectionHeading } from "../section-heading"
 import { SolutionPhoto } from "../solution-photo"
 
-const order = ["gestion-scolaire", "gestion-hospitaliere", "drones-agricoles", "intelligence-artificielle", "cloud-souverain"]
+const order = [
+  "gestion-scolaire",
+  "gestion-hospitaliere",
+  "drones-agricoles",
+  "gestion-domaniale",
+  "gestion-douaniere",
+  "intelligence-artificielle",
+  "cloud-souverain",
+]
 const tabs = order.map((slug) => solutions.find((solution) => solution.slug === slug)!)
 
 export function Showcase() {

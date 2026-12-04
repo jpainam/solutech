@@ -294,10 +294,10 @@ export default async function SolutionPage({ params }: Props) {
       <section className="bg-sand-50 py-24 sm:py-28">
         <div className="shell">
           <SectionHeading eyebrow="Nos autres solutions" title="Une offre complète pour le Tchad numérique" />
-          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {others.map((other, index) => (
-              <Reveal key={other.slug} delay={index * 0.06} className="h-full">
-                <SolutionCard solution={other} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" />
+              <Reveal key={other.slug} delay={(index % 3) * 0.06} className="h-full">
+                <SolutionCard solution={other} sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" />
               </Reveal>
             ))}
           </div>

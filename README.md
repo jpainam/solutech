@@ -1,6 +1,6 @@
 # SoluTech TD
 
-Site vitrine de SoluTech TD : drones agricoles, gestion scolaire et hospitalière, intelligence artificielle et cloud souverain pour le Tchad.
+Site vitrine de SoluTech TD : drones agricoles, gestion scolaire, hospitalière, domaniale et douanière, intelligence artificielle et cloud souverain pour le Tchad.
 
 Next.js 16 (App Router), React 19, Tailwind CSS 4, Motion et ui-sdk.
 

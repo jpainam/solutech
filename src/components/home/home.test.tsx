@@ -13,13 +13,23 @@ test("the showcase has a tab per sector, each showing its own solution", async (
   render(<Showcase />)
   const list = screen.getByRole("tablist", { name: "Choisir un domaine" })
   const tabs = within(list).getAllByRole("tab")
-  expect(tabs.map((tab) => tab.textContent)).toEqual(["Éducation", "Santé", "Agriculture", "IA", "Cloud"])
+  expect(tabs.map((tab) => tab.textContent)).toEqual([
+    "Éducation",
+    "Santé",
+    "Agriculture",
+    "Foncier",
+    "Douanes",
+    "IA",
+    "Cloud",
+  ])
   expect(tabs[0]).toHaveAttribute("aria-selected", "true")
 
   for (const [sector, slug] of [
     ["Éducation", "gestion-scolaire"],
     ["Santé", "gestion-hospitaliere"],
     ["Agriculture", "drones-agricoles"],
+    ["Foncier", "gestion-domaniale"],
+    ["Douanes", "gestion-douaniere"],
     ["IA", "intelligence-artificielle"],
     ["Cloud", "cloud-souverain"],
   ]) {

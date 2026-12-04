@@ -7,7 +7,7 @@ import { site } from "@/content/site"
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Demandez une démonstration des solutions SoluTech TD : drones agricoles, gestion scolaire et hospitalière, intelligence artificielle et cloud souverain.",
+    "Demandez une démonstration des solutions SoluTech TD : drones agricoles, gestion scolaire, hospitalière, domaniale et douanière, intelligence artificielle et cloud souverain.",
   alternates: { canonical: "/contact" },
 }
 
