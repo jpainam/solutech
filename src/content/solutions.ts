@@ -51,18 +51,23 @@ export type SolutionSlug =
   | "intelligence-artificielle"
   | "cloud-souverain"
 
-export type Tone = "agri" | "edu" | "health" | "ai" | "cloud"
+// Stock photos from Unsplash (free commercial use, https://unsplash.com/license),
+// illustrating each sector: they do not show SoluTech TD's own projects.
+// Each comment gives the source page: unsplash.com/photos/<id>.
+export type Photo = { src: string; alt: string }
 
 export type Solution = {
   slug: SolutionSlug
   name: string
   sector: string
-  tone: Tone
   icon: LucideIcon
   headline: string
   summary: string
   intro: string
-  image?: { src: string; alt: string }
+  /** Cards and the top of the solution page. */
+  cover: Photo
+  /** Home page tabs and the "En pratique" section of the solution page. */
+  scene: Photo
   challenge: string
   approach: string
   features: Feature[]
@@ -78,13 +83,22 @@ export const solutions: Solution[] = [
     slug: "drones-agricoles",
     name: "Drones agricoles",
     sector: "Agriculture",
-    tone: "agri",
     icon: Plane,
     headline: "Suivre et traiter les cultures depuis le ciel",
     summary:
       "Nos drones traitent et surveillent les cultures, parcelle par parcelle.",
     intro:
       "Nous fournissons, déployons et opérons des drones agricoles adaptés aux conditions du Sahel, avec des pilotes formés et une plateforme de suivi des missions.",
+    cover: {
+      // nMDwrS1NsIE, DRONE EFT
+      src: "/images/solutions/drones-agricoles-cover.jpg",
+      alt: "Un drone agricole pulvérise un champ cultivé en rangs",
+    },
+    scene: {
+      // oosrKe_BcbQ, Michel Isamuna (fleuve Niger)
+      src: "/images/solutions/drones-agricoles-scene.jpg",
+      alt: "Vue aérienne de cultures irriguées le long d'un fleuve, dans le Sahel",
+    },
     challenge:
       "L'agriculture et l'élevage font vivre la majorité de la population tchadienne. Pourtant, les campagnes agricoles restent exposées aux pluies irrégulières, aux ravageurs et aux criquets, avec des parcelles difficiles d'accès et peu de données fiables pour décider. Les traitements manuels sont lents, coûteux et exposent les agriculteurs aux produits phytosanitaires.",
     approach:
@@ -150,7 +164,6 @@ export const solutions: Solution[] = [
     slug: "gestion-scolaire",
     name: "Gestion scolaire nationale",
     sector: "Éducation",
-    tone: "edu",
     icon: GraduationCap,
     headline:
       "Une seule plateforme pour toutes les écoles du pays",
@@ -158,6 +171,16 @@ export const solutions: Solution[] = [
       "Le ministère suit ses écoles, ses élèves et ses examens au même endroit.",
     intro:
       "De l'école de village jusqu'au ministère, une même plateforme relie établissements, délégations provinciales et administration centrale.",
+    cover: {
+      // FMk_-rH3zjg, Fatima Yusuf
+      src: "/images/solutions/gestion-scolaire-cover.jpg",
+      alt: "Trois écolières lisent ensemble un manuel en classe",
+    },
+    scene: {
+      // VC6MGt9ZoBA, Emmanuel Ikwuegbu
+      src: "/images/solutions/gestion-scolaire-scene.jpg",
+      alt: "Une classe nombreuse pendant un cours de lecture",
+    },
     challenge:
       "Des milliers d'établissements répartis dans les 23 provinces, et un pilotage qui repose encore largement sur des registres papier et des remontées tardives. Effectifs, notes, affectations d'enseignants, examens : les données arrivent incomplètes, et trop tard pour éclairer les décisions.",
     approach:
@@ -234,7 +257,6 @@ export const solutions: Solution[] = [
     slug: "gestion-hospitaliere",
     name: "Gestion hospitalière",
     sector: "Santé",
-    tone: "health",
     icon: HeartPulse,
     headline:
       "Un dossier médical qui suit le patient d'un établissement à l'autre",
@@ -242,6 +264,16 @@ export const solutions: Solution[] = [
       "Un seul dossier par patient, relié à la pharmacie et au laboratoire.",
     intro:
       "Un système d'information hospitalier complet et interopérable, déployable dans un établissement ou à l'échelle de tout le pays.",
+    cover: {
+      // BsboLMESZg8, Ninthgrid
+      src: "/images/solutions/gestion-hospitaliere-cover.jpg",
+      alt: "Un médecin prend la tension d'un patient en consultation",
+    },
+    scene: {
+      // XzHAcQoxngk, Ninthgrid
+      src: "/images/solutions/gestion-hospitaliere-scene.jpg",
+      alt: "Un médecin s'entretient avec un patient, un ordinateur portable sur le bureau",
+    },
     challenge:
       "Dossiers papier dispersés, examens refaits faute de résultats disponibles, ruptures de médicaments repérées trop tard : l'information de santé est fragmentée entre les services et les établissements. Les soignants perdent du temps, et le ministère manque de données à jour pour décider.",
     approach:
@@ -318,13 +350,22 @@ export const solutions: Solution[] = [
     slug: "intelligence-artificielle",
     name: "Intelligence artificielle",
     sector: "IA",
-    tone: "ai",
     icon: Brain,
     headline: "L'IA, sans envoyer vos données à l'étranger",
     summary:
       "Des assistants et des modèles d'IA pour l'administration et les entreprises.",
     intro:
       "Des assistants et des modèles d'IA qui travaillent sur vos données sans qu'elles quittent votre périmètre : sur vos serveurs, ou dans notre cloud souverain au Tchad.",
+    cover: {
+      // K-ZsC7YdJ6Y, Sear Greyson
+      src: "/images/solutions/intelligence-artificielle-cover.jpg",
+      alt: "Des piles de dossiers papier attachés par des rubans",
+    },
+    scene: {
+      // IgUR1iX0mqM, @disruptxn (NESA by Makers)
+      src: "/images/solutions/intelligence-artificielle-scene.jpg",
+      alt: "Deux collègues travaillent ensemble devant un écran d'ordinateur",
+    },
     challenge:
       "L'intelligence artificielle transforme l'administration et l'économie. Mais les outils grand public envoient les données vers des serveurs à l'étranger, soumis à d'autres lois. Pour un État, y confier des documents sensibles revient à perdre le contrôle de ses informations.",
     approach:
@@ -434,13 +475,22 @@ export const solutions: Solution[] = [
     slug: "cloud-souverain",
     name: "Cloud souverain",
     sector: "Cloud",
-    tone: "cloud",
     icon: Cloud,
     headline: "Les données de l'État, hébergées au Tchad",
     summary:
       "Stockage privé et cloud gouvernemental, installés et gérés par nos équipes.",
     intro:
       "Nous concevons, déployons et gérons des clouds privés pour l'administration et les entreprises : une infrastructure dédiée, hébergée au Tchad et supervisée par des équipes locales.",
+    cover: {
+      // M5tzZtFCOfs, Taylor Vick
+      src: "/images/solutions/cloud-souverain-cover.jpg",
+      alt: "Baies de serveurs et câbles réseau dans un centre de données",
+    },
+    scene: {
+      // ufT32_VFS-I, Valentin Lacoste
+      src: "/images/solutions/cloud-souverain-scene.jpg",
+      alt: "Un technicien intervient sur une baie de serveurs",
+    },
     challenge:
       "Messageries, sauvegardes, applications métiers : une grande partie des données publiques est hébergée à l'étranger ou sur des serveurs isolés, sans plan de sauvegarde. Une panne, une cyberattaque ou une décision prise hors du pays peut les rendre inaccessibles du jour au lendemain.",
     approach:

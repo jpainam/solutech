@@ -38,8 +38,6 @@
   --color-flag-blue: #002664;
   --color-flag-yellow: #fecb00;
   --color-flag-red: #c60c30;
-
-  --animate-caret: caret 1s steps(1) infinite;
 }
 
 @keyframes rise {
@@ -54,55 +52,6 @@
     translate: 0 var(--wave, 0);
   }
 }
-@keyframes caret {
-  50% {
-    opacity: 0;
-  }
-}
-@keyframes rotor {
-  to {
-    rotate: 360deg;
-  }
-}
-@keyframes hover-y {
-  0%,
-  100% {
-    translate: 0 0;
-  }
-  50% {
-    translate: 0 -6px;
-  }
-}
-@keyframes drip {
-  0% {
-    translate: 0 0;
-    opacity: 0;
-  }
-  15% {
-    opacity: 0.9;
-  }
-  100% {
-    translate: 0 46px;
-    opacity: 0;
-  }
-}
-@keyframes sweep {
-  0% {
-    translate: 0 -120%;
-  }
-  100% {
-    translate: 0 120%;
-  }
-}
-@keyframes blink {
-  0%,
-  100% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0.2;
-  }
-}
 @keyframes pulse-ring {
   0% {
     scale: 0.4;
@@ -111,37 +60,6 @@
   100% {
     scale: 2.4;
     opacity: 0;
-  }
-}
-@keyframes draw {
-  to {
-    stroke-dashoffset: 0;
-  }
-}
-@keyframes flow {
-  to {
-    stroke-dashoffset: -40;
-  }
-}
-@keyframes travel {
-  from {
-    offset-distance: 0%;
-  }
-  to {
-    offset-distance: 100%;
-  }
-}
-@keyframes grow-y {
-  from {
-    scale: 1 0;
-  }
-}
-@keyframes trace {
-  from {
-    stroke-dashoffset: 820;
-  }
-  to {
-    stroke-dashoffset: 0;
   }
 }
 
@@ -193,58 +111,15 @@
   .anim-unfurl {
     animation: unfurl 1s cubic-bezier(0.2, 0.8, 0.2, 1) var(--delay, 0s) both;
   }
-  .anim-rotor {
-    transform-box: fill-box;
-    transform-origin: center;
-    animation: rotor 0.32s linear infinite;
-  }
-  .anim-hover {
-    animation: hover-y 4s ease-in-out infinite;
-  }
-  .anim-drip {
-    animation: drip 1.4s ease-in infinite;
-  }
-  .anim-sweep {
-    transform-box: fill-box;
-    animation: sweep 4.5s ease-in-out infinite alternate;
-  }
-  .anim-trace {
-    stroke-dasharray: 110 710;
-    animation: trace 3.2s linear infinite;
-  }
-  .anim-blink {
-    animation: blink 2.2s ease-in-out infinite;
-  }
   .anim-pulse-ring {
     transform-box: fill-box;
     transform-origin: center;
     animation: pulse-ring 2.6s ease-out infinite;
   }
-  .anim-draw {
-    stroke-dasharray: var(--length, 600);
-    stroke-dashoffset: var(--length, 600);
-    animation: draw var(--duration, 2.4s) cubic-bezier(0.65, 0, 0.35, 1) forwards;
-  }
-  .anim-flow {
-    stroke-dasharray: 4 16;
-    animation: flow 1.6s linear infinite;
-  }
-  .anim-travel {
-    offset-rotate: 0deg;
-    animation: travel var(--duration, 3s) linear infinite;
-  }
-  .anim-grow-y {
-    transform-box: fill-box;
-    transform-origin: bottom;
-    animation: grow-y 1.2s cubic-bezier(0.2, 0.8, 0.2, 1) both;
-  }
 
   @media (prefers-reduced-motion: reduce) {
     [class*="anim-"] {
       animation: none !important;
-    }
-    .anim-draw {
-      stroke-dashoffset: 0;
     }
   }
 

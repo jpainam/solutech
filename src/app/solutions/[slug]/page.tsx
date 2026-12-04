@@ -5,11 +5,10 @@ import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
 import { CtaBand } from "@/components/cta-band"
-import { mockups } from "@/components/mockups"
 import { Reveal } from "@/components/reveal"
 import { SectionHeading } from "@/components/section-heading"
 import { SolutionCard } from "@/components/solution-card"
-import { SolutionVisual } from "@/components/solution-visual"
+import { SolutionPhoto } from "@/components/solution-photo"
 import { getSolution, solutions, type Feature } from "@/content/solutions"
 import { buttonStyles } from "@/lib/styles"
 
@@ -62,7 +61,6 @@ export default async function SolutionPage({ params }: Props) {
   const solution = getSolution((await params).slug)
   if (!solution) notFound()
 
-  const Mockup = mockups[solution.tone]
   const others = solutions.filter((other) => other.slug !== solution.slug)
 
   return (
@@ -138,7 +136,7 @@ export default async function SolutionPage({ params }: Props) {
             className="relative"
           >
             <div className="relative aspect-16/11 overflow-hidden rounded-[2rem] border border-white/10 bg-ink-950">
-              <SolutionVisual solution={solution} variant="hero" eager sizes="(min-width: 1024px) 40rem, 100vw" />
+              <SolutionPhoto photo={solution.cover} eager sizes="(min-width: 1024px) 40rem, 100vw" />
             </div>
           </motion.div>
         </div>
@@ -166,12 +164,7 @@ export default async function SolutionPage({ params }: Props) {
       <section className="relative overflow-hidden bg-ink-950 py-24 sm:py-32">
         <div className="shell relative grid items-center gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
           <div>
-            <SectionHeading
-              tone="dark"
-              eyebrow="La plateforme en action"
-              title="Ce que voient vos équipes au quotidien"
-              intro="Un aperçu de l'interface. La démonstration se fait sur vos propres cas d'usage, avec vos équipes."
-            />
+            <SectionHeading tone="dark" eyebrow="En pratique" title="Ce que nous mettons en place" />
             <Reveal delay={0.1}>
               <ul className="mt-8 space-y-3">
                 {solution.highlights.map((highlight) => (
@@ -185,8 +178,8 @@ export default async function SolutionPage({ params }: Props) {
               </ul>
             </Reveal>
           </div>
-          <Reveal delay={0.1}>
-            <Mockup />
+          <Reveal delay={0.1} className="relative aspect-4/3 overflow-hidden rounded-[1.75rem] bg-ink-900 ring-1 ring-white/10">
+            <SolutionPhoto photo={solution.scene} sizes="(min-width: 1024px) 44rem, 100vw" />
           </Reveal>
         </div>
       </section>
@@ -304,7 +297,7 @@ export default async function SolutionPage({ params }: Props) {
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
             {others.map((other, index) => (
               <Reveal key={other.slug} delay={index * 0.06} className="h-full">
-                <SolutionCard solution={other} />
+                <SolutionCard solution={other} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" />
               </Reveal>
             ))}
           </div>

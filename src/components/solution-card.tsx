@@ -2,14 +2,17 @@ import { ArrowRight } from "lucide-react"
 import Link from "next/link"
 import type { Solution } from "@/content/solutions"
 import { cn } from "@/lib/cn"
-import { SolutionVisual } from "./solution-visual"
+import { SolutionPhoto } from "./solution-photo"
 
 export function SolutionCard({
   solution,
+  sizes,
   large = false,
   headingLevel: Heading = "h3",
 }: {
   solution: Solution
+  /** The card's width in its grid, for the photo's `sizes` attribute. */
+  sizes: string
   large?: boolean
   headingLevel?: "h2" | "h3"
 }) {
@@ -20,10 +23,10 @@ export function SolutionCard({
         className="flex h-full flex-col rounded-[1.75rem] focus-visible:outline-offset-4"
       >
         <div className={cn("relative overflow-hidden", large ? "aspect-video" : "aspect-16/10")}>
-          <SolutionVisual
-            solution={solution}
+          <SolutionPhoto
+            photo={solution.cover}
             decorative
-            sizes={large ? "(min-width: 1024px) 50vw, 100vw" : "(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"}
+            sizes={sizes}
             className="transition-transform duration-700 ease-out group-hover:scale-[1.04]"
           />
         </div>
