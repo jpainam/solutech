@@ -40,17 +40,18 @@ test("an agent finds every control on the home page by name", async () => {
     expect(labels, `${label} is missing from the snapshot`).toContain(label)
   }
 
+  const prive = faq.find((item) => item.id === "prive")!
   const questions = components.find((entry) => entry.label === "Questions fréquentes")
-  const offline = questions?.items?.find((item) => item.label.includes("connexion Internet"))
-  expect(offline, "the FAQ lists its questions").toBeDefined()
+  const item = questions?.items?.find((entry) => entry.label.includes("secteur privé"))
+  expect(item, "the FAQ lists its questions").toBeDefined()
 
   const result = await agent.act({
     steps: [
       { ref: "Choisir un domaine", action: "setValue", args: ["Santé"] },
-      { ref: "Questions fréquentes", action: "setValue", args: [[offline!.value]] },
+      { ref: "Questions fréquentes", action: "setValue", args: [[item!.value]] },
     ],
   })
   expect(result.ok, result.error?.message).toBe(true)
   expect(screen.getByRole("tab", { name: "Santé" })).toHaveAttribute("aria-selected", "true")
-  expect(screen.getByRole("button", { name: faq[2].question })).toHaveAttribute("aria-expanded", "true")
+  expect(screen.getByRole("button", { name: prive.question })).toHaveAttribute("aria-expanded", "true")
 })

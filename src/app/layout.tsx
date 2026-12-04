@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next"
-import { Inter, Source_Serif_4 } from "next/font/google"
+import { Plus_Jakarta_Sans } from "next/font/google"
 import { AgentBridge } from "@/components/agent-bridge"
 import { MotionProvider } from "@/components/motion-provider"
 import { SiteFooter } from "@/components/site-footer"
@@ -7,8 +7,10 @@ import { SiteHeader } from "@/components/site-header"
 import { site } from "@/content/site"
 import "./globals.css"
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" })
-const serif = Source_Serif_4({ subsets: ["latin"], variable: "--font-serif", axes: ["opsz"], display: "swap" })
+const sans = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  variable: "--font-sans",
+})
 
 const title = `${site.name} · ${site.tagline}`
 
@@ -33,7 +35,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="fr" className={`${inter.variable} ${serif.variable}`}>
+    <html lang="fr" className={sans.variable}>
       <body>
         <a
           href="#contenu"

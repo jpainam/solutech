@@ -6,8 +6,8 @@ import { buttonStyles } from "@/lib/styles"
 import { Reveal } from "./reveal"
 
 export function CtaBand({
-  title = "Construisons ensemble le Tchad numérique.",
-  text = "Présentez-nous votre besoin : nous vous proposons une démonstration sur vos propres cas d'usage et une première analyse de votre projet.",
+  title = "Parlons de votre projet.",
+  text = "Nous vous ferons une démonstration sur vos propres cas d'usage.",
 }: {
   title?: string
   text?: string
@@ -18,10 +18,7 @@ export function CtaBand({
         <Reveal>
           <div className="rounded-[2rem] border border-white/10 bg-ink-900 px-6 py-14 sm:px-14 sm:py-20">
             <div className="max-w-2xl">
-              <p className="text-xs font-semibold tracking-[0.2em] text-gold-300 uppercase">
-                Parlons de votre projet
-              </p>
-              <h2 className="mt-4 font-display text-3xl leading-[1.1] font-semibold tracking-tight text-balance text-white sm:text-5xl">
+              <h2 className="font-display text-3xl leading-[1.1] font-semibold tracking-tight text-balance text-white sm:text-5xl">
                 {title}
               </h2>
               <p className="mt-5 text-lg leading-relaxed text-pretty text-white/70">{text}</p>

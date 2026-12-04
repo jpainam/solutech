@@ -80,9 +80,9 @@ export const solutions: Solution[] = [
     sector: "Agriculture",
     tone: "agri",
     icon: Plane,
-    headline: "L'agriculture de précision, du ciel au champ",
+    headline: "Suivre et traiter les cultures depuis le ciel",
     summary:
-      "Pulvérisation ciblée, cartographie et suivi des cultures par drone, pour les projets agricoles publics et privés.",
+      "Nos drones traitent et surveillent les cultures, parcelle par parcelle.",
     intro:
       "Nous fournissons, déployons et opérons des drones agricoles adaptés aux conditions du Sahel, avec des pilotes formés et une plateforme de suivi des missions.",
     challenge:
@@ -141,7 +141,7 @@ export const solutions: Solution[] = [
       "Sociétés agro-industrielles",
     ],
     highlights: [
-      "Traitements ciblés au bon endroit et à la bonne dose",
+      "Traitements ciblés, à la bonne dose",
       "Imagerie multispectrale pour suivre la santé des cultures",
       "Pilotes formés et maintenance assurée au Tchad",
     ],
@@ -153,9 +153,9 @@ export const solutions: Solution[] = [
     tone: "edu",
     icon: GraduationCap,
     headline:
-      "Un système d'information unique pour toute l'éducation nationale",
+      "Une seule plateforme pour toutes les écoles du pays",
     summary:
-      "Une plateforme pour le ministère de l'Éducation : établissements, élèves, enseignants, examens et statistiques en temps réel.",
+      "Le ministère suit ses écoles, ses élèves et ses examens au même endroit.",
     intro:
       "De l'école de village jusqu'au ministère, une même plateforme relie établissements, délégations provinciales et administration centrale.",
     challenge:
@@ -225,8 +225,8 @@ export const solutions: Solution[] = [
       "Partenaires de l'éducation",
     ],
     highlights: [
-      "Un identifiant unique pour chaque élève et chaque enseignant",
-      "Des statistiques nationales consolidées en temps réel",
+      "Un identifiant unique par élève et par enseignant",
+      "Statistiques nationales consolidées automatiquement",
       "Saisie hors ligne, en français ou en arabe",
     ],
   },
@@ -237,9 +237,9 @@ export const solutions: Solution[] = [
     tone: "health",
     icon: HeartPulse,
     headline:
-      "Un dossier patient unique, du centre de santé à l'hôpital national",
+      "Un dossier médical qui suit le patient d'un établissement à l'autre",
     summary:
-      "Dossier médical électronique, pharmacie, laboratoire et pilotage sanitaire pour le ministère de la Santé publique.",
+      "Un seul dossier par patient, relié à la pharmacie et au laboratoire.",
     intro:
       "Un système d'information hospitalier complet et interopérable, déployable dans un établissement ou à l'échelle de tout le pays.",
     challenge:
@@ -309,9 +309,9 @@ export const solutions: Solution[] = [
       "Programmes de santé et partenaires",
     ],
     highlights: [
-      "Un dossier médical unique, partagé entre établissements",
-      "Pharmacie, laboratoire et facturation reliés au dossier",
-      "Indicateurs sanitaires transmis au ministère en temps réel",
+      "Accès réservé aux soignants habilités",
+      "Alertes de rupture de médicaments",
+      "Indicateurs transmis automatiquement au ministère",
     ],
   },
   {
@@ -320,9 +320,9 @@ export const solutions: Solution[] = [
     sector: "IA",
     tone: "ai",
     icon: Brain,
-    headline: "Une IA souveraine, au service de l'État et des entreprises",
+    headline: "L'IA, sans envoyer vos données à l'étranger",
     summary:
-      "IA gouvernementale hébergée au Tchad, respectueuse de la confidentialité des données publiques, et IA sur mesure pour les entreprises.",
+      "Des assistants et des modèles d'IA pour l'administration et les entreprises.",
     intro:
       "Des assistants et des modèles d'IA qui travaillent sur vos données sans qu'elles quittent votre périmètre : sur vos serveurs, ou dans notre cloud souverain au Tchad.",
     challenge:
@@ -425,8 +425,8 @@ export const solutions: Solution[] = [
       "Entreprises, ONG et PME",
     ],
     highlights: [
-      "Des modèles hébergés au Tchad ou dans vos locaux",
-      "Assistants en français et en arabe, sans fuite de données",
+      "Modèles hébergés au Tchad ou dans vos locaux",
+      "Assistants en français et en arabe",
       "Numérisation des archives et aide à la décision",
     ],
   },
@@ -436,9 +436,9 @@ export const solutions: Solution[] = [
     sector: "Cloud",
     tone: "cloud",
     icon: Cloud,
-    headline: "Les données de l'État, hébergées et protégées au Tchad",
+    headline: "Les données de l'État, hébergées au Tchad",
     summary:
-      "Stockage privé et cloud gouvernemental conçus, déployés et gérés par SoluTech TD, avec des données qui ne quittent pas le pays.",
+      "Stockage privé et cloud gouvernemental, installés et gérés par nos équipes.",
     intro:
       "Nous concevons, déployons et gérons des clouds privés pour l'administration et les entreprises : une infrastructure dédiée, hébergée au Tchad et supervisée par des équipes locales.",
     challenge:
@@ -496,9 +496,9 @@ export const solutions: Solution[] = [
       "Opérateurs et grandes entreprises",
     ],
     highlights: [
-      "Un cloud privé dédié, hébergé au Tchad",
+      "Un cloud privé dédié",
       "Sauvegardes sur plusieurs sites et plan de reprise",
-      "Supervision et support assurés par des équipes locales",
+      "Supervision et support assurés localement",
     ],
   },
 ]

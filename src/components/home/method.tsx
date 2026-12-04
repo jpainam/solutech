@@ -15,27 +15,27 @@ const steps = [
   {
     icon: SearchCheck,
     title: "Diagnostic",
-    text: "Analyse des besoins, de l'existant et des contraintes du terrain, avec vos équipes.",
+    text: "Nous étudions vos besoins et le terrain avec vos équipes.",
   },
   {
     icon: FlaskConical,
     title: "Projet pilote",
-    text: "Un périmètre limité, une province, un hôpital ou une coopérative, pour valider la solution.",
+    text: "La solution est testée dans une province, un hôpital ou une coopérative.",
   },
   {
     icon: Rocket,
-    title: "Déploiement national",
-    text: "Extension progressive, reprise des données et intégration aux systèmes existants.",
+    title: "Déploiement",
+    text: "Elle s'étend ensuite par étapes, avec la reprise de vos données.",
   },
   {
     icon: GraduationCap,
     title: "Formation",
-    text: "Formation des utilisateurs et des équipes techniques, documentation en français et en arabe.",
+    text: "Utilisateurs et techniciens sont formés, en français ou en arabe.",
   },
   {
     icon: LifeBuoy,
-    title: "Exploitation et support",
-    text: "Maintenance, supervision et évolutions, avec un engagement de service.",
+    title: "Maintenance",
+    text: "Nous assurons le support et les évolutions dans la durée.",
   },
 ]
 
@@ -83,11 +83,7 @@ export function Method() {
   return (
     <section id="methode" className="bg-sand-50 py-24 sm:py-32">
       <div className="shell">
-        <SectionHeading
-          eyebrow="Notre méthode"
-          title="Du diagnostic au déploiement national, pas à pas"
-          intro="Chaque projet commence petit, se mesure sur le terrain, puis s'étend. Une démarche éprouvée pour réussir des projets publics d'envergure."
-        />
+        <SectionHeading eyebrow="Notre méthode" title="Un pilote d'abord, puis tout le pays" />
         <div className="relative mt-16">
           <span
             aria-hidden="true"

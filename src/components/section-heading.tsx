@@ -2,7 +2,7 @@ import { cn } from "@/lib/cn"
 import { Reveal } from "./reveal"
 
 type SectionHeadingProps = {
-  eyebrow: string
+  eyebrow?: string
   title: React.ReactNode
   intro?: React.ReactNode
   tone?: "dark" | "light"
@@ -27,18 +27,21 @@ export function SectionHeading({
         className,
       )}
     >
-      <p
-        className={cn(
-          "inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em]",
-          dark ? "text-gold-300" : "text-gold-700",
-        )}
-      >
-        <span className="h-px w-6 bg-current" aria-hidden="true" />
-        {eyebrow}
-      </p>
+      {eyebrow ? (
+        <p
+          className={cn(
+            "inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.2em]",
+            dark ? "text-gold-300" : "text-gold-700",
+          )}
+        >
+          <span className="h-px w-6 bg-current" aria-hidden="true" />
+          {eyebrow}
+        </p>
+      ) : null}
       <h2
         className={cn(
-          "mt-4 font-display text-3xl font-semibold leading-[1.1] tracking-tight text-balance sm:text-4xl lg:text-5xl",
+          "font-display text-3xl font-semibold leading-[1.1] tracking-tight text-balance sm:text-4xl lg:text-5xl",
+          eyebrow && "mt-4",
           dark ? "text-white" : "text-ink-950",
         )}
       >

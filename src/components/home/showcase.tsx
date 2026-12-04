@@ -14,12 +14,7 @@ export function Showcase() {
   return (
     <section className="relative overflow-hidden bg-ink-950 py-24 sm:py-32">
       <div className="shell relative">
-        <SectionHeading
-          tone="dark"
-          eyebrow="Nos plateformes en action"
-          title="Des outils prêts pour les ministères et les entreprises"
-          intro="Chaque plateforme se présente en démonstration sur vos propres cas d'usage. Voici un aperçu de ce que voient vos équipes au quotidien."
-        />
+        <SectionHeading tone="dark" eyebrow="Nos plateformes" title="Ce que voient vos équipes" />
 
         <Reveal className="mt-12">
           <Tabs defaultValue={tabs[0].slug}>
@@ -51,11 +46,9 @@ export function Showcase() {
                   className="mt-10 grid items-center gap-10 focus-visible:outline-offset-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16"
                 >
                   <div>
-                    <p className="text-sm font-semibold text-gold-300">{solution.name}</p>
-                    <h3 className="mt-3 font-display text-2xl font-semibold tracking-tight text-balance text-white sm:text-3xl">
+                    <h3 className="font-display text-2xl font-semibold tracking-tight text-balance text-white sm:text-3xl">
                       {solution.headline}
                     </h3>
-                    <p className="mt-4 leading-relaxed text-white/70">{solution.intro}</p>
                     <ul className="mt-7 space-y-3">
                       {solution.highlights.map((highlight) => (
                         <li key={highlight} className="flex items-start gap-3 text-white/85">

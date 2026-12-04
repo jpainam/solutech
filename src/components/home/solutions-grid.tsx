@@ -16,13 +16,7 @@ export function SolutionsGrid() {
   return (
     <section id="solutions" className="bg-sand-50 py-24 sm:py-32">
       <div className="shell">
-        <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
-          <SectionHeading
-            eyebrow="Nos solutions"
-            title="Cinq domaines, une même exigence de souveraineté"
-            intro="Des plateformes pensées pour l'échelle nationale, déployées progressivement et opérées au Tchad, avec vos équipes."
-          />
-        </div>
+        <SectionHeading eyebrow="Nos solutions" title="Cinq domaines d'intervention" />
         <div className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-6 lg:gap-6">
           {solutions.map((solution, index) => (
             <Reveal key={solution.slug} delay={(index % 3) * 0.08} className={cn("h-full", spans[index])}>

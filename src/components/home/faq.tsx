@@ -18,11 +18,7 @@ export function Faq() {
     <section id="faq" className="bg-white py-24 sm:py-32">
       <div className="shell grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
         <div>
-          <SectionHeading
-            eyebrow="Questions fréquentes"
-            title="Vos questions, nos réponses"
-            intro="Souveraineté, déploiement, langues, propriété des données : l'essentiel de ce que nous demandent ministères et entreprises."
-          />
+          <SectionHeading title="Questions fréquentes" />
           <Reveal className="mt-9" delay={0.1}>
             <Button render={<Link href="/contact" />} className={buttonStyles.dark}>
               Poser une autre question

@@ -15,10 +15,7 @@ export function SiteFooter() {
           <Link href="/" aria-label="SoluTech TD, retour à l'accueil" className="inline-block rounded-lg">
             <Logo />
           </Link>
-          <p className="mt-5 text-sm leading-relaxed text-white/60">
-            {site.tagline}. Drones agricoles, éducation, santé, intelligence
-            artificielle et cloud, conçus pour les réalités du pays.
-          </p>
+          <p className="mt-5 text-sm leading-relaxed text-balance text-white/60">{site.tagline}.</p>
         </div>
 
         <nav aria-label="Solutions">
@@ -84,9 +81,8 @@ export function SiteFooter() {
         </div>
       </div>
       <div className="border-t border-white/10">
-        <div className="shell flex flex-col gap-2 py-6 text-xs text-white/55 sm:flex-row sm:items-center sm:justify-between">
+        <div className="shell py-6 text-xs text-white/55">
           <p>© {new Date().getFullYear()} SoluTech TD. Tous droits réservés.</p>
-          <p>Solutions technologiques souveraines · Tchad</p>
         </div>
       </div>
     </footer>

@@ -2,8 +2,8 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-serif), ui-serif, Georgia, "Times New Roman", serif;
+  /* --font-sans is set on <html> by next/font in layout.tsx */
+  --font-display: var(--font-sans);
 
   --color-ink-950: #151311;
   --color-ink-900: #1c1a17;
@@ -39,19 +39,19 @@
   --color-flag-yellow: #fecb00;
   --color-flag-red: #c60c30;
 
-  --animate-marquee: marquee 50s linear infinite;
   --animate-caret: caret 1s steps(1) infinite;
 }
 
-@keyframes marquee {
-  to {
-    transform: translateX(-50%);
-  }
-}
 @keyframes rise {
   from {
     opacity: 0;
     translate: 0 0.6em;
+  }
+}
+@keyframes unfurl {
+  from {
+    opacity: 0;
+    translate: 0 var(--wave, 0);
   }
 }
 @keyframes caret {
@@ -190,6 +190,9 @@
   .anim-rise {
     animation: rise 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) var(--delay, 0s) both;
   }
+  .anim-unfurl {
+    animation: unfurl 1s cubic-bezier(0.2, 0.8, 0.2, 1) var(--delay, 0s) both;
+  }
   .anim-rotor {
     transform-box: fill-box;
     transform-origin: center;
@@ -237,8 +240,7 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
-    [class*="anim-"],
-    .animate-marquee {
+    [class*="anim-"] {
       animation: none !important;
     }
     .anim-draw {
